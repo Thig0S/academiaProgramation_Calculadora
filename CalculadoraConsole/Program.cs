@@ -1,0 +1,75 @@
+﻿while (true)
+{
+    
+
+Console.WriteLine("--------------------");
+Console.WriteLine("Calculadora!");
+Console.WriteLine("--------------------");
+
+System.Console.WriteLine("1 - Adicao");
+System.Console.WriteLine("2 - Subtracao");
+System.Console.WriteLine("3 - Multiplicacao");
+System.Console.WriteLine("4 - Divisao");
+
+System.Console.WriteLine("Digite a operacao desejada: ");
+string opcao = Console.ReadLine();
+
+System.Console.WriteLine();
+Console.WriteLine("Digite o primeiro numero: ");
+string strprimeiroNumero = Console.ReadLine();
+
+Console.WriteLine("Digite o segundo numero: ");
+string strsegundoNumero = Console.ReadLine();
+
+int primeiroNumero = Convert.ToInt32(strprimeiroNumero);
+int segundoNumero = Convert.ToInt32(strsegundoNumero);
+
+int resultado = 0;
+
+switch (opcao)
+{
+    case "1":
+    {
+        resultado = primeiroNumero + segundoNumero;
+        break;
+    }
+
+    case "2":
+    {
+        resultado = primeiroNumero - segundoNumero;
+        break;
+    }
+
+    case "3":
+    {
+        resultado = primeiroNumero * segundoNumero;
+        break;
+    }
+
+    case "4":
+    {
+        if (segundoNumero == 0)
+        {
+            Console.WriteLine("Nao e possivel dividir por ZERO!");
+            return;
+        }
+
+        resultado = primeiroNumero / segundoNumero;
+        break;
+    }
+
+    default:
+    {
+        Console.WriteLine("Digite uma opcao VALIDA!");
+        return;
+    }
+} 
+
+Console.WriteLine($"Resultado: {resultado}");
+
+System.Console.WriteLine("Deseja fazer o calculo novamente? (S/N)");
+if(Console.ReadLine().ToLower() != "s")
+    {
+        break;
+    }
+}
