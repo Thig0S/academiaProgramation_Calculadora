@@ -1,6 +1,6 @@
 ﻿while (true)
 {
-    
+Console.Clear();
 
 Console.WriteLine("--------------------");
 Console.WriteLine("Calculadora!");
@@ -12,19 +12,30 @@ System.Console.WriteLine("3 - Multiplicacao");
 System.Console.WriteLine("4 - Divisao");
 
 System.Console.WriteLine("Digite a operacao desejada: ");
-string opcao = Console.ReadLine();
+string? opcao = Console.ReadLine();
+
 
 System.Console.WriteLine();
 Console.WriteLine("Digite o primeiro numero: ");
-string strprimeiroNumero = Console.ReadLine();
+string? strprimeiroNumero = Console.ReadLine();
 
 Console.WriteLine("Digite o segundo numero: ");
-string strsegundoNumero = Console.ReadLine();
+string? strsegundoNumero = Console.ReadLine();
 
-int primeiroNumero = Convert.ToInt32(strprimeiroNumero);
-int segundoNumero = Convert.ToInt32(strsegundoNumero);
+bool primeiroNumVazio = string.IsNullOrEmpty(strprimeiroNumero);
+bool segundoNumVazio = string.IsNullOrEmpty(strsegundoNumero);
 
-int resultado = 0;
+if(primeiroNumVazio || segundoNumVazio)
+    {
+        System.Console.WriteLine("Digite um numero valido!");
+        Console.ReadLine();
+        continue;
+    }
+
+decimal primeiroNumero = Convert.ToDecimal(strprimeiroNumero);
+decimal segundoNumero = Convert.ToDecimal(strsegundoNumero);
+
+decimal resultado;
 
 switch (opcao)
 {
@@ -61,7 +72,8 @@ switch (opcao)
     default:
     {
         Console.WriteLine("Digite uma opcao VALIDA!");
-        return;
+        Console.ReadLine(); 
+        continue;
     }
 } 
 
