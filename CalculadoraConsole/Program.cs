@@ -24,8 +24,8 @@ string? opcao = Console.ReadLine();
         {
             System.Console.WriteLine($"{tabuada} X {i} = {tabuada * i}");
         }
-        
-        break;
+        Console.ReadLine();
+        continue;
     }
 
 System.Console.WriteLine();
