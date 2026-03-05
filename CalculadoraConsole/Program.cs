@@ -10,10 +10,23 @@ System.Console.WriteLine("1 - Adicao");
 System.Console.WriteLine("2 - Subtracao");
 System.Console.WriteLine("3 - Multiplicacao");
 System.Console.WriteLine("4 - Divisao");
+System.Console.WriteLine("5 - Tabuada");
 
 System.Console.WriteLine("Digite a operacao desejada: ");
 string? opcao = Console.ReadLine();
 
+    if (opcao == "5")
+    {
+        System.Console.Write("Digite o numero para a tabuada: ");
+        int tabuada = Convert.ToInt32(Console.ReadLine());
+
+        for(int i = 1; i <= 10; i++)
+        {
+            System.Console.WriteLine($"{tabuada} X {i} = {tabuada * i}");
+        }
+        
+        break;
+    }
 
 System.Console.WriteLine();
 Console.WriteLine("Digite o primeiro numero: ");
