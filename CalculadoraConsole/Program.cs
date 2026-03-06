@@ -1,7 +1,4 @@
-﻿using System.Collections.Generic;
-List<string> historico = List<string>();
-
-while (true)
+﻿while (true)
 {
 Console.Clear();
 
@@ -14,7 +11,6 @@ System.Console.WriteLine("2 - Subtracao");
 System.Console.WriteLine("3 - Multiplicacao");
 System.Console.WriteLine("4 - Divisao");
 System.Console.WriteLine("5 - Tabuada");
-System.Console.WriteLine("6 - Ver historico");
 
 System.Console.WriteLine("Digite a operacao desejada: ");
 string? opcao = Console.ReadLine();
@@ -30,14 +26,6 @@ string? opcao = Console.ReadLine();
         }
         Console.ReadLine();
         continue;
-    }
-    if(opcao == "5")
-    {
-        foreach(int i in historico)
-        {
-            System.Console.WriteLine(i);
-        }
-        Console.ReadLine();
     }
 
 System.Console.WriteLine();
@@ -67,21 +55,18 @@ switch (opcao)
     case "1":
     {
         resultado = primeiroNumero + segundoNumero;
-        historico.Add(primeiroNumero + "+" + segundoNumero + "=" + resultado);
         break;
     }
 
     case "2":
     {
         resultado = primeiroNumero - segundoNumero;
-         historico.Add(primeiroNumero + "-" + segundoNumero + "=" + resultado);
         break;
     }
 
     case "3":
     {
         resultado = primeiroNumero * segundoNumero;
-         historico.Add(primeiroNumero + "*" + segundoNumero + "=" + resultado);
         break;
     }
 
@@ -94,7 +79,6 @@ switch (opcao)
         }
 
         resultado = primeiroNumero / segundoNumero;
-        historico.Add(primeiroNumero + "/" + segundoNumero + "=" + resultado);
         break;
     }
 
